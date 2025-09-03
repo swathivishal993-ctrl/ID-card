@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student ID Card Front & Back</title>
+
+<style>
+
+    body {
+
+        font-family: Arial, sans-serif;
+
+        background: linear-gradient(to right, #ffecd2, #fcb69f);
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        height: 100vh;
+
+        margin: 0;
+
+    }
+
+    .card-container {
+
+        display: flex;
+
+        gap: 20px;
+
+    }
+
+    .card {
+
+        background-color: white;
+
+        width: 260px;
+
+        border-radius: 12px;
+
+        padding: 20px;
+
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+
+        border: 3px solid transparent;
+
+        background-clip: padding-box;
+
+        transition: transform 0.3s ease;
+
+        text-align: center;
+
+    }
+
+    /* Different colours for front & back */
+
+    .card.front {
+
+        border-color: #6a5acd;
+
+    }
+
+    .card.back {
+
+        border-color: #ff6347;
+
+    }
+
+    .card:hover {
+
+        transform: scale(1.05);
+
+    }
+
+    /* Photo Styling */
+
+    .photo {
+
+        width: 90px;
+
+        height: 90px;
+
+        border-radius: 50%;
+
+        object-fit: cover;
+
+        border: 2px solid #333;
+
+        margin: 10px 0;
+
+    }
+
+    /* Headings */
+
+    .institution {
+
+        font-size: 18px;
+
+        font-weight: bold;
+
+        color: #004aad;
+
+    }
+
+    .student-name {
+
+        font-size: 20px;
+
+        font-weight: bold;
+
+        color: #333;
+
+        margin: 5px 0;
+
+    }
+
+    .info p {
+
+        margin: 5px 0;
+
+        font-size: 14px;
+
+        color: #555;
+
+    }
+
+    .info p strong {
+
+        color: #222;
+
+    }
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card-container">
+
+    <!-- Front Side -->
+
+    <div class="card front">
+
+        <div class="institution">Vidhya Sagar Women's College, Chengalpattu</div>
+
+           <img scr="Profile photo.jpeg"alt="Student Photo" class="photo">
+
+        <div class="student-name">Swathi.S</div>
+
+        <div class="info">
+
+            <p><strong>Department:</strong> Computer Science</p>
+
+            <p><strong>Academic Year:</strong> 2024-2027</p>
+
+        </div>
+
+    </div>
+
+    <!-- Back Side -->
+
+    <div class="card back">
+
+        <h2>Student Details</h2>
+
+        <div class="info" style="text-align:left;">
+
+            <p><strong>Address:</strong> No.22,panchayat union primary school street,pukkathurai.             
+       . </p>
+
+            <p><strong>Blood Group:</strong> o+ve</p>
+
+            <p><strong>Date of Birth:</strong> 16 oct 2006</p>
+
+            <p><strong>Mobile:</strong> +91 8220198610</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
